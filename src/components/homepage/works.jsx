@@ -41,6 +41,20 @@ const Works = () => {
 								2024 Apr - 2025 Apr
 							</div>
 						</div>
+						<div className="work">
+							<img
+								src="../oncoor_inc_logo.jpeg"
+								alt="company logo"
+								className="work-image"
+							/>
+							<div className="work-title">Oncoor</div>
+							<div className="work-subtitle">
+								Associate Software Engineer <br /> (Full-Time)
+							</div>
+							<div className="work-duration">
+								2026 Apr - Present
+							</div>
+						</div>
 					</div>
 				}
 			/>
@@ -88,10 +102,11 @@ const Works = () => {
 							/>
 							<div className="work-title">IIT Sri Lanka</div>
 							<div className="work-subtitle">
-								BEng. Software Engineering (Reading) <br />
+								BEng. Software Engineering <br /> (First Class
+								Honors)
 							</div>
 							<div className="work-duration">
-								2022 Sep - 2026 Apr
+								2022 Sep - 2026 Nov
 							</div>
 						</div>
 					</div>

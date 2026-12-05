@@ -14,7 +14,7 @@ const INFO = {
 	homepage: {
 		title: "Aaqil Ruzzan. Full-stack web developer, and SE Undergraduate.",
 		description:
-			"As a developer with 1.5 years of experience building enterprise-level software systems within the JavaScript ecosystem, I specialize in crafting high-quality, scalable code. Currently finishing my degree, I am actively expanding my skill set into .NET and am eagerly seeking a new professional role to contribute to innovative projects.",
+			"Full-stack software engineer with 2+ years of experience taking complex operational problems from client discovery to production systems. Skilled in React, TypeScript, NestJS, Python, and multi-dialect SQL, with hands-on experience automating data workflows and shipping LLM/RAG solutions. Driven by business impact, fast AI-assisted execution, and end-to-end ownership.",
 	},
 
 	about: {
